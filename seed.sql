@@ -1,4 +1,5 @@
 USE library;
+
 INSERT INTO categories(libelle) VALUES
 ('Programmation'),
 ('Cybersécurité'),
@@ -35,9 +36,6 @@ VALUES
 ('Gödel, Escher, Bach', 'Douglas R. Hofstadter', '9780465026562', 1999, 2);
 
 
-SELECT COUNT(*) As total_categories FROM categories;
-SELECT COUNT(*) As total_ouvrages FROM ouvrages;
-
 
 SELECT * FROM ouvrages;
 
@@ -56,7 +54,6 @@ VALUES
 ('Naciri', 'Lina', 'lina.naciri@example.com', '0601234567', '2026-10-25', 'actif');
 
 
-SELECT COUNT(*) AS total_adherents FROM adherents;
 SELECT * FROM adherents;
 
 -- Prets
@@ -88,17 +85,15 @@ VALUES
 ('2026-10-09', '2026-10-23', '2026-10-30', 4, 40),
 ('2026-10-11', '2026-10-25', '2026-10-29', 5, 41);
 
-SELECT COUNT(*) AS total_prets FROM prets;
 
 
 INSERT INTO ouvrage_categories (ouvrage_id, categorie_id)
 VALUES
- (28, 1), (29, 1), (30, 1), (31, 1), (44, 1), (45, 1),
- (32, 2), (33, 2), (34, 2), (35, 2),
- (36, 3), (37, 3), (38, 3),
- (39, 4), (40, 4),
- (41, 5), (42, 5), (43, 5),
- (46, 6), (47, 6),
- (48, 7), (1, 7), (2, 7);
-
-
+ (1, 1), (2, 1), (3, 1), (4, 1), (5, 1),
+ (6, 2), (7, 2), (8, 2), (9, 2),
+ (10, 3), (11, 3), (12, 3),
+ (13, 4), (14, 4),
+ (15, 5), (16, 5), (17, 5),
+ (18, 1), (19, 1),
+ (20, 6), (21, 6),
+ (22, 7);

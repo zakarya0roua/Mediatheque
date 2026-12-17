@@ -7,19 +7,22 @@ CREATE TABLE IF NOT EXISTS adherents ( -- ila makanx nxao tabl
     id INT AUTO_INCREMENT PRIMARY KEY, -- ikon farid o y3ti id jdid 
     nom VARCHAR(100) NOT NULL,  --  lhad a9sa nta3 ahrof o maidonx null 
     prenom VARCHAR(100) NOT NULL, 
-    email VARCHAR(150) UNIQUE,   -- bax mayt3awdx email 
+    email VARCHAR(150) NOT NULL UNIQUE,   -- bax mayt3awdx email 
     telephone VARCHAR(20),
     date_inscription DATE NOT NULL,  -- talrikh 
-    statut VARCHAR(20) DEFAULT 'actif'
+    statut ENUM('actif', 'suspendu') DEFAULT 'actif'
 );
 
 CREATE TABLE IF NOT EXISTS ouvrages (    -- Ma3lomat al kitab
     id INT AUTO_INCREMENT PRIMARY KEY,
     auteur VARCHAR(100) NOT NULL,
     isbn VARCHAR(150)  UNIQUE NOT NULL,
-    annee_publication YEAR,
+    annee_publication SMALLINT,
     titre VARCHAR(250) NOT NULL,
-    nombre_exemplaires INT NOT NULL DEFAULT 1
+    nombre_exemplaires INT NOT NULL DEFAULT 1,
+
+    CHECK (nombre_exemplaires >= 0),
+    CHECK (annee_publication BETWEEN 1000 AND 2026)
 );
 
 CREATE TABLE IF NOT EXISTS categories (     -- ma3lomat tsnif al kitaab 

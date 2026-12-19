@@ -12,7 +12,7 @@ CREATE TABLE IF NOT EXISTS adherents ( -- ila makanx nxao tabl
     date_inscription DATE NOT NULL,  -- talrikh 
     statut ENUM('actif', 'suspendu') DEFAULT 'actif'
 );
-
+9
 CREATE TABLE IF NOT EXISTS ouvrages (    -- Ma3lomat al kitab
     id INT AUTO_INCREMENT PRIMARY KEY,
     auteur VARCHAR(100) NOT NULL,

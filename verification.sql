@@ -71,4 +71,3 @@ SELECT p.id, p.ouvrage_id FROM prets p LEFT JOIN ouvrages o ON p.ouvrage_id = o.
 -- Résultat attendu : rejet de l'insertion
 -- Résultat obtenu : ERROR 1452 (foreign key constraint fails)
 -- Statut : PASS
-```

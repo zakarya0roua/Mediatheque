@@ -9,7 +9,7 @@ FROM adherents
     INNER JOIN prets ON adherents.id = prets.adherent_id
     INNER JOIN ouvrages ON prets.ouvrage_id = ouvrages.id
 WHERE prets.date_retour_reelle IS NULL
-    AND prets.date_retour_prevue < '2026-12-17';
+    AND prets.date_retour_prevue < CURRENT_DATE();
 
 -- 2. Afficher les ouvrages les plus empruntés
 SELECT
